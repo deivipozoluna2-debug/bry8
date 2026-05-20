@@ -1,0 +1,212 @@
+<<! html>
+<html lang=DOCTYPE"es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería Brayan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Audio de fondo -->
+    <audio id="backgroundMusic" loop autoplay>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=relaxing-145038.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <svg class="logo-svg" viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Fondo con gradiente -->
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4749e9;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3431e7;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="rgba(0,0,0,0.3)"/>
+                        </filter>
+                    </defs>
+                    
+                    <!-- Icono de martillo estilizado -->
+                    <g transform="translate(10, 10)" filter="url(#shadow)">
+                        <!-- Mango del martillo -->
+                        <rect x="18" y="25" width="12" height="45" rx="3" fill="url(#logoGradient)"/>
+                        <!-- Cabeza del martillo -->
+                        <rect x="5" y="8" width="38" height="22" rx="5" fill="url(#logoGradient)"/>
+                        <!-- Detalles del martillo -->
+                        <rect x="8" y="12" width="32" height="3" rx="1" fill="rgba(255,255,255,0.3)"/>
+                        <rect x="8" y="23" width="32" height="3" rx="1" fill="rgba(255,255,255,0.3)"/>
+                    </g>
+                    
+                    <!-- Texto principal con efecto -->
+                    <text x="70" y="35" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" filter="url(#shadow)">Ferretería</text>
+                    <text x="70" y="60" font-family="Arial, sans-serif" font-size="18" font-weight="500" fill="white" filter="url(#shadow)">Brayan</text>
+                    
+                    <!-- Línea decorativa -->
+                    <line x1="70" y1="68" x2="280" y2="68" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+                </svg>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Todo para tu construcción y hogar</h2>
+                <p>Calidad, variedad y los mejores precios en herramientas y materiales</p>
+                <a href="#productos" class="btn">Ver Productos</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a782?w=600" alt="Herramientas de construcción">
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2>Conoce Nuestra Ferretería</h2>
+            <div class="video-container">
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/CY0kv0pdaDQ" 
+                    title="14 HERRAMIENTAS de construcción que revolucionarán tu vida" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2>Nuestros Productos</h2>
+            <div class="productos-grid">
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400" alt="Herramientas manuales">
+                    <h3>Herramientas Manuales</h3>
+                    <p>Martillos, destornilladores, llaves y más</p>
+                    <span class="precio">Desde $15.00</span>
+                </div>
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400" alt="Herramientas eléctricas">
+                    <h3>Herramientas Eléctricas</h3>
+                    <p>Taladros, sierras, lijadoras y más</p>
+                    <span class="precio">Desde $45.00</span>
+                </div>
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400" alt="Pinturas">
+                    <h3>Pinturas y Acabados</h3>
+                    <p>Colores de alta calidad para tus proyectos</p>
+                    <span class="precio">Desde $20.00</span>
+                </div>
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?w=400" alt="Plomería">
+                    <h3>Plomería</h3>
+                    <p>Tuberías, grifos y accesorios</p>
+                    <span class="precio">Desde $10.00</span>
+                </div>
+                <div class="producto-card">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400" alt="Electricidad">
+                    <h3>Electricidad</h3>
+                    <p>Cables, interruptores y iluminación</p>
+                    <span class="precio">Desde $8.00</span>
+                </div>
+                <div class="producto-card">
+                    <img src="sierra_circular.jpg.png" alt="Materiales de construcción">
+                    <h3>Materiales de Construcción</h3>
+                    <p>Cemento, arena, ladrillos y más</p>
+                    <span class="precio">Desde $5.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="icon">🚚</div>
+                    <h3>Domicilio Gratis</h3>
+                    <p>Entrega gratuita en compras mayores a $100</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">💳</div>
+                    <h3>Múltiples Formas de Pago</h3>
+                    <p>Aceptamos efectivo, tarjetas y transferencias</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">🔧</div>
+                    <h3>Asesoría Técnica</h3>
+                    <p>Expertos listos para ayudarte en tu proyecto</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="icon">📦</div>
+                    <h3>Cortes Especiales</h3>
+                    <p>Cortamos madera, tubería y más a tu medida</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p>Punta de villa, mella</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <p>8295762526</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">✉️</span>
+                        <p>brayan.luna.pozo@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🕐</span>
+                        <p>Lun - Sáb: 9:00 AM - 7:00 PM</p>
+                    </div>
+                </div>
+                <form class="contacto-form" id="contactForm">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Teléfono">
+                    <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ferretería De brayan Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
